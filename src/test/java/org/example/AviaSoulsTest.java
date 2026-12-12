@@ -99,7 +99,7 @@ class AviaSoulsTest {
 
         Ticket ticket1 = new Ticket("Москва", "Санкт-Петербург", 200, 10, 12);
         Ticket ticket2 = new Ticket("Москва", "Санкт-Петербург", 100, 11, 14);
-        Ticket ticket3 = new Ticket("Москва", "Уфа", 250, 10, 16);
+        Ticket ticket3 = new Ticket("Москва", "Уфа", 200, 10, 16);
         Ticket ticket4 = new Ticket("Москва", "Санкт-Петербург", 400, 7, 7);
         Ticket ticket5 = new Ticket("Уфа", "Санкт-Петербург", 800, 4, 9);
         Ticket ticket6 = new Ticket("Москва", "Санкт-Петербург", 200, 6, 10);
@@ -118,7 +118,7 @@ class AviaSoulsTest {
         Comparator<Ticket> comparator = new TicketTimeComparator();
 
         Ticket[] actual = aviaSouls.searchAndSortBy("Москва", "Санкт-Петербург", comparator);
-        Ticket[] expected = {ticket8, ticket1, ticket2, ticket6, ticket4};
+        Ticket[] expected = {ticket4, ticket8, ticket1, ticket2, ticket6};
 
         Assertions.assertArrayEquals(actual, expected);
     }
